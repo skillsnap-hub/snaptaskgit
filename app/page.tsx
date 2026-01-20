@@ -116,7 +116,3 @@ function Step({ number, title, description }: { number: number; title: string; d
     </div>
   )
 }
-
-export function Loading() {
-  return null
-}
